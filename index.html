@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<script>
+  class Student {
+    #name;
+    #surname;
+    #email;
+    #phone;
+    #age;
+
+    constructor(name, surname, email, phone, age) {
+      this.#name = name;
+      this.#surname = surname;
+      this.#email = email;
+      this.#phone = phone;
+      this.#age = age;
+    }
+
+    get Name() {
+      return this.#name;
+    }
+    set Name(value) {
+      this.#name = value;
+    }
+    get Surname() {
+      return this.#surname;
+    }
+    set Surname(value) {
+      this.#surname = value;
+    }
+
+    get Email() {
+      return this.#email;
+    }
+    set Email(value) {
+      this.#email = value;
+    }
+    get Phone() {
+      return this.#phone;
+    }
+    set Phone(value) {
+      this.#phone = value;
+    }
+    get Age() {
+      return this.#age;
+    }
+    set Age(value) {
+      this.#age = value;
+    }
+  }
+
+  let object1 = new Student("Sergei", "Volodimirovich", "Vlodimirovich@gmail.com", "+123456789", 24);
+
+  console.log(object1.Name);
+  console.log(object1.Surname);
+  console.log(object1.Email);
+  console.log(object1.Phone);
+
+  object1.Name = "Sergei";
+  object1.Surname = "Sergeev";
+
+  console.log(object1.Name);
+  console.log(object1.Surname);
+</script>
+</body>
+</html>
